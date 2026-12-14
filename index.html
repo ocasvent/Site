@@ -760,16 +760,16 @@ footer{border-top:1px solid var(--line);padding-block:32px;font-size:.85rem;colo
         <h2>Aparat + montaj, la preț fix</h2>
         <p>Alegi puterea după suprafața camerei. Prețul e pentru pachetul complet: aparat, kit de montaj și manoperă, fără costuri ascunse.</p>
       </div>
-      <div class="promo" id="promotie" data-until="2026-12-31T23:59:59+02:00">
+      <div class="promo" id="promotie">
         <img src="img/1266b5d3c2.jpg" alt="Aer condiționat Vortex 12.000 BTU montat de Ocas Vent într-un dormitor" loading="lazy">
         <div class="promo-b">
-          <span class="promo-tag">Promoție prelungită până pe 31 decembrie</span>
+          <span class="promo-tag">Promoție în limita stocului disponibil</span>
           <h3>Vortex Inverter 12.000 BTU, cu montaj inclus</h3>
           <div class="pp">2.350 lei<small>preț final cu TVA: aparat + kit de montaj + manoperă montaj standard</small></div>
           <ul><li>Inverter A++, agent R32, încălzește și răcește</li><li>Pentru camere de 20–35 m²</li><li>3 ani garanție producător, 12 luni garanție manoperă</li><li>Montaj standard, aceleași condiții ca la pachetele Ferroli</li></ul>
           <div class="pp2"><b>Ai traseul frigorific deja tras?</b> <span>1.875,50 lei</span><small>preț cu TVA (1.550 lei + TVA): aparat + montaj + materiale de montaj, dacă traseele frigorifice sunt deja trase la poziția aparatului (blocuri noi cu preinstalare). Pentru alte amplasări sau modificări de traseu facem o ofertă separată.</small></div>
           <div class="btns"><a class="btn primary" href="https://wa.me/40752632558?text=Bun%C4%83%20ziua%21%20Sunt%20interesat%20de%20promo%C8%9Bia%20Vortex%2012.000%20BTU%20cu%20montaj%20inclus%20%282.350%20lei%29.%20Localitatea%3A%20" target="_blank" rel="noopener">Comandă pe WhatsApp</a><a class="btn" href="tel:+40752632558">Sună: 0752 632 558</a></div>
-          <span class="label">Model VAI1223FFWOKWR · în limita stocului</span>
+          <span class="label">Model VAI1223FFWOKWR</span>
         </div>
       </div>
       <div class="btu" id="putere">
@@ -1538,7 +1538,7 @@ document.getElementById('f').addEventListener('submit',function(e){e.preventDefa
   window.open(wa,'_blank','noopener');
 });
 </script>
-<script>(function(){var p=document.getElementById('promotie');if(!p)return;if(Date.now()>new Date(p.getAttribute('data-until')).getTime()){p.remove();document.querySelectorAll('.promo-opt').forEach(function(o){o.remove()});}})();</script>
+<script>(function(){var p=document.getElementById('promotie');if(!p||!p.getAttribute('data-until'))return;if(Date.now()>new Date(p.getAttribute('data-until')).getTime()){p.remove();document.querySelectorAll('.promo-opt').forEach(function(o){o.remove()});}})();</script>
 <div id="ovcc" role="dialog" aria-live="polite" aria-label="Cookie-uri" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:560px;margin:0 auto;background:#0E1A24;color:#F3F6F8;border-radius:14px;padding:16px 18px;box-shadow:0 10px 30px rgba(0,0,0,.3);font:14px/1.45 'IBM Plex Sans',system-ui,sans-serif">
 <p style="margin:0 0 12px">Folosim cookie-uri Google Ads doar ca să vedem câți clienți vin din reclame. Le punem numai dacă ești de acord. <a href="/#cookies" style="color:#6FAAF0">Detalii</a></p>
 <div style="display:flex;gap:10px;flex-wrap:wrap"><button type="button" id="ovcc-yes" style="flex:1;min-width:120px;padding:10px 14px;border:0;border-radius:10px;background:#1B6FD1;color:#fff;font-weight:600;cursor:pointer">Accept</button><button type="button" id="ovcc-no" style="flex:1;min-width:120px;padding:10px 14px;border:1px solid #5A6B78;border-radius:10px;background:transparent;color:#F3F6F8;font-weight:600;cursor:pointer">Refuz</button></div></div>
