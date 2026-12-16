@@ -875,7 +875,7 @@ footer{border-top:1px solid var(--line);padding-block:32px;font-size:.85rem;colo
         </div>
         <ul class="extra-list mnt-list">
           <li><label class="ex-c" for="mi"><input id="mi" type="checkbox" checked data-price="160"><span><b>Unitate interioară</b><small>Curățare și igienizare filtre, vaporizator și turbină</small></span></label><b id="mpi">160 lei</b></li>
-          <li><label class="ex-c" for="me"><input id="me" type="checkbox" data-price="105"><span><b>Unitate exterioară</b><small>Curățare baterie (condensator) și ventilator. Preț pentru unitate accesibilă: pe sol, balcon, terasă sau până la 3 m înălțime.</small></span></label><b id="mpe">105 lei</b></li>
+          <li><label class="ex-c" for="me"><input id="me" type="checkbox" data-price="145"><span><b>Unitate exterioară</b><small>Curățare baterie (condensator) și ventilator. Preț pentru unitate accesibilă: pe sol, balcon, terasă sau până la 3 m înălțime.</small></span></label><b id="mpe">145 lei</b></li>
         </ul>
         <div class="mnt-acc" id="macc" hidden>
           <span class="mnt-acc-h">Unde e unitatea exterioară?</span>
@@ -1503,7 +1503,7 @@ document.querySelectorAll('[data-brand]').forEach(function(a){a.addEventListener
 (function(){
   var i=document.getElementById('mi'),e=document.getElementById('me'),n=document.getElementById('mn');if(!i)return;
   function cnt(){return Math.min(20,Math.max(1,parseInt(n.value,10)||1));}
-  var PR={1:[160,105,'9.000–12.000 BTU'],2:[180,120,'18.000 BTU'],3:[200,130,'24.000 BTU']};
+  var PR={1:[160,145,'9.000–12.000 BTU'],2:[180,165,'18.000 BTU'],3:[200,180,'24.000 BTU']};
   function sz(){var r=document.querySelector('input[name=msz]:checked');return PR[r?r.value:1];}
   function acc(){var r=document.querySelector('input[name=macc]:checked');return r?+r.value:0;}
   function upd(){var c=cnt(),s=0,p=[],z=sz();document.getElementById('macc').hidden=!e.checked;document.getElementById('mpi').textContent=z[0]+' lei';document.getElementById('mpe').textContent=z[1]+' lei';
