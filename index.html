@@ -867,7 +867,7 @@ footer{border-top:1px solid var(--line);padding-block:32px;font-size:.85rem;colo
         </div>
       </div>
       <div class="extra mnt" id="igienizare">
-        <div class="extra-head"><h3>Igienizare aer condiționat tip split</h3><p>Bifează ce vrei să curățăm. Poți alege doar unitatea interioară, doar cea exterioară sau amândouă. Prețuri pe aparat, cu TVA inclus.</p></div>
+        <div class="extra-head"><h3>Igienizare aer condiționat tip split</h3><p>Bifează ce vrei să curățăm. Poți alege doar unitatea interioară, doar cea exterioară sau amândouă. Prețuri pe aparat, <b>fără TVA</b>. La total se adaugă TVA 21%.</p></div>
         <div class="mnt-size" role="radiogroup" aria-label="Puterea aparatului">
           <label for="ms1"><input id="ms1" type="radio" name="msz" value="1" checked><span>9.000 – 12.000 BTU</span></label>
           <label for="ms2"><input id="ms2" type="radio" name="msz" value="2"><span>18.000 BTU</span></label>
@@ -887,7 +887,7 @@ footer{border-top:1px solid var(--line);padding-block:32px;font-size:.85rem;colo
         </div>
         <div class="mnt-n"><label for="mn">Câte aparate?</label><div class="mnt-step"><button type="button" id="mnm" aria-label="Mai puține aparate">−</button><input id="mn" type="number" min="1" max="20" value="1" inputmode="numeric"><button type="button" id="mnp" aria-label="Mai multe aparate">+</button></div></div>
         <div class="calc-sum">
-          <div><span class="label">Total igienizare</span><strong id="mtot">160 lei</strong><small id="mdet">1 aparat · unitate interioară</small></div>
+          <div><span class="label">Total igienizare</span><strong id="mtot">160 lei + TVA</strong><small id="mtva">193,60 lei cu TVA 21%</small><small id="mdet">1 aparat · unitate interioară</small></div>
           <button type="button" class="btn primary" id="msend">Programează igienizarea</button>
         </div>
       </div>
@@ -1509,7 +1509,7 @@ document.querySelectorAll('[data-brand]').forEach(function(a){a.addEventListener
   function upd(){var c=cnt(),s=0,p=[],z=sz();document.getElementById('macc').hidden=!e.checked;document.getElementById('mpi').textContent=z[0]+' lei';document.getElementById('mpe').textContent=z[1]+' lei';
     if(i.checked){s+=z[0];p.push('unitate interioară');}if(e.checked){s+=z[1];p.push('unitate exterioară');}
     var a=e.checked?acc():0,tot=s*c+(a>0?a:0);
-    document.getElementById('mtot').textContent=tot.toLocaleString('ro-RO')+' lei'+(a<0?' + acces (ofertă)':'');
+    document.getElementById('mtot').textContent=tot.toLocaleString('ro-RO')+' lei + TVA'+(a<0?' + acces (ofertă)':'');document.getElementById('mtva').textContent=(Math.round(tot*121)/100).toLocaleString('ro-RO',{minimumFractionDigits:2,maximumFractionDigits:2})+' lei cu TVA 21%';
     if(e.checked&&a!==0)p.push(a<0?'acces de stabilit':(a===215?'scara mare':'nacelă'));
     document.getElementById('mdet').textContent=p.length?(c+(c==1?' aparat ':' aparate ')+z[2]+' · '+p.join(' + ')):'Bifează cel puțin o unitate.';
     document.getElementById('msend').disabled=!p.length;}
@@ -1521,7 +1521,7 @@ document.querySelectorAll('[data-brand]').forEach(function(a){a.addEventListener
   document.getElementById('msend').addEventListener('click',function(){
     var t=document.getElementById('tip'),m=document.getElementById('msg');
     if(t)t.value='Mentenanță';
-    if(m)m.value='Igienizare: '+document.getElementById('mdet').textContent+'\nTotal: '+document.getElementById('mtot').textContent+'\n\nAdresă și când vă convine: ';
+    if(m)m.value='Igienizare: '+document.getElementById('mdet').textContent+'\nTotal: '+document.getElementById('mtot').textContent+' ('+document.getElementById('mtva').textContent+')'+'\n\nAdresă și când vă convine: ';
     var c=document.getElementById('contact');if(c)c.scrollIntoView({behavior:'smooth'});if(m)setTimeout(function(){m.focus();},500);
   });
   upd();
